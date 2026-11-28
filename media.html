@@ -1,20 +1,81 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
+<title>Graphics and Media</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Media</title>
 <link rel="stylesheet" href="style.css">
-
 </head>
 <body>
-<nav><ul>
+<h1>Graphics and Media</h1>
+<nav aria-label="Main navigation"><ul>
 <li><a href="index.html">Home</a></li>
-<li><a href="tables.html">Timetable</a></li>
-<li><a href="register.html">Register</a></li>
-<li><a href="media.html" class="active" aria-current="page">Media</a></li>
+<li><a href="tables.html">Timetable and Lists</a></li>
+<li><a href="register.html">Registration Form</a></li>
+<li><a class="active" aria-current="page" href="media.html">Graphics and Media</a></li>
 </ul></nav>
-<h1>Media</h1>
-<figure><img src="arrow.png" width="16" height="16" alt="Right-pointing green arrow"><figcaption>Custom list marker</figcaption></figure>
+<h2>Canvas Drawing</h2>
+<canvas id="houseCanvas" width="600" height="330">Your browser does not support canvas.</canvas>
+
+<h2>SVG Drawing</h2>
+<svg width="600" height="330" viewBox="0 0 600 330" xmlns="http://www.w3.org/2000/svg">
+<rect x="0" y="0" width="600" height="330" fill="#ffffff"/>
+<circle cx="510" cy="55" r="30" fill="#d89a45"/>
+<rect x="170" y="140" width="250" height="145" fill="#d6a16c" stroke="#292522" stroke-width="3"/>
+<polygon points="140,145 295,35 450,145" fill="#9b4d2e"/>
+<rect x="275" y="205" width="50" height="80" fill="#704c32"/>
+<rect x="195" y="170" width="50" height="45" fill="#f1d8a8"/>
+<line x1="0" y1="290" x2="600" y2="290" stroke="#9b4d2e" stroke-width="5"/>
+<text x="300" y="320" text-anchor="middle" font-size="20">My SVG House</text>
+</svg>
+
+<h2>Video</h2>
+<video width="640" controls poster="poster.svg">
+<source src="campus-intro.mp4" type="video/mp4">
+Your browser does not support video.
+</video>
+
+<h2>Audio</h2>
+<audio controls>
+<source src="campus-theme.wav" type="audio/wav">
+Your browser does not support audio.
+</audio>
+
+<h2>Iframe</h2>
+<iframe src="index.html" title="My personal home page" width="650" height="350">Your browser does not support iframes.</iframe>
+
+<script>
+const canvas = document.getElementById("houseCanvas");
+const ctx = canvas.getContext("2d");
+ctx.fillStyle = "#ffffff";
+ctx.fillRect(0, 0, 600, 330);
+ctx.fillStyle = "#d6a16c";
+ctx.fillRect(170, 140, 250, 145);
+ctx.fillStyle = "#9b4d2e";
+ctx.beginPath();
+ctx.moveTo(140, 145);
+ctx.lineTo(295, 35);
+ctx.lineTo(450, 145);
+ctx.closePath();
+ctx.fill();
+ctx.fillStyle = "#704c32";
+ctx.fillRect(275, 205, 50, 80);
+ctx.fillStyle = "#f1d8a8";
+ctx.fillRect(195, 170, 50, 45);
+ctx.beginPath();
+ctx.arc(510, 55, 30, 0, Math.PI * 2);
+ctx.fillStyle = "#d89a45";
+ctx.fill();
+ctx.beginPath();
+ctx.moveTo(0, 290);
+ctx.lineTo(600, 290);
+ctx.strokeStyle = "#9b4d2e";
+ctx.lineWidth = 5;
+ctx.stroke();
+ctx.fillStyle = "#292522";
+ctx.font = "20px Arial";
+ctx.textAlign = "center";
+ctx.fillText("My Canvas House", 300, 320);
+</script>
 </body>
 </html>

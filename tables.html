@@ -1,28 +1,106 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Timetable</title>
-<link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<title>Timetable and Lists</title>
 
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav><ul>
+<h1 id="main-heading">My Weekly <span class="accent">Timetable</span> and Lists</h1>
+<nav aria-label="Main navigation"><ul>
 <li><a href="index.html">Home</a></li>
-<li><a href="tables.html" class="active" aria-current="page">Timetable</a></li>
-<li><a href="register.html">Register</a></li>
-<li><a href="media.html">Media</a></li>
+<li><a class="active" aria-current="page" href="tables.html">Timetable and Lists</a></li>
+<li><a href="register.html">Registration Form</a></li>
+<li><a href="media.html">Graphics and Media</a></li>
 </ul></nav>
-<h1>Timetable</h1>
+<h2>My Weekly Timetable</h2>
+<div class="table-wrap">
 <table>
-<caption>Sample weekly study timetable</caption>
-<thead><tr><th>Subject</th><th>Minutes</th></tr></thead>
+<caption>Sample weekly timetable</caption>
+<thead>
+<tr>
+<th>Group</th><th>Day</th>
+<th>Period 1</th><th>Period 2</th><th>Period 3</th>
+<th>Period 4</th><th>Period 5</th><th>Period 6</th><th>Period 7</th>
+</tr>
+</thead>
 <tbody>
-<tr><td>Programming Fundamentals</td><td>60</td></tr>
-<tr><td>ICT</td><td>45</td></tr>
-<tr><td>Calculus</td><td>50</td></tr>
+<tr>
+<th rowspan="5">Weekdays</th><th>Monday</th>
+<td>—</td>
+<td>Advisory Class</td>
+<td>Foundational Maths (MA114)</td>
+<td>AICT (CS181)</td>
+<td colspan="3">Fehm-e-Quran I (FQ100)</td>
+</tr>
+<tr>
+<th>Tuesday</th>
+<td>Pakistan Studies (HU115)</td>
+<td>Programming Fundamentals (CS111)</td>
+<td>Functional English (EL170)</td>
+<td colspan="3">Applied Physics Lab (PH111L)</td>
+<td>—</td>
+</tr>
+<tr>
+<th>Wednesday</th>
+<td>—</td><td>—</td>
+<td>Foundational Maths (MA114)</td>
+<td>Applied Physics (PH111)</td>
+<td colspan="3">Programming Fundamentals Lab (CS111L)</td>
+</tr>
+<tr>
+<th>Thursday</th>
+<td>—</td>
+<td>Foundational Maths (MA114)</td>
+<td>Pakistan Studies (HU115)</td>
+<td>Applied Physics (PH111)</td>
+<td>Functional English (EL170)</td>
+<td>Functional English (EL170)</td>
+<td>—</td>
+</tr>
+<tr>
+<th>Friday</th>
+<td>—</td>
+<td>AICT (CS181)</td>
+<td>Programming Fundamentals (CS111)</td>
+<td>Programming Fundamentals (CS111)</td>
+<td colspan="3">Applications of Information and Communication Technologies Lab (CS181L)</td>
+</tr>
 </tbody>
+<tfoot>
+<tr><td colspan="9">Sample weekly timetable</td></tr>
+</tfoot>
 </table>
+</div>
+
+<div class="list-section">
+<h2>Steps to Make a Web Page</h2>
+<ol>
+<li>Open a text editor.</li>
+<li>Write the basic HTML structure.</li>
+<li>Add headings, paragraphs, links, and images.</li>
+<li>Save the file with the .html extension.</li>
+<li>Open the file in a web browser.</li>
+</ol>
+</div>
+<div class="list-section">
+<h2>My BSCS Courses</h2>
+<ul>
+<li>AICT<ul><li>AICT Lab</li></ul></li>
+<li>Programming Fundamentals (PF)<ul><li>PF Lab</li></ul></li>
+<li>Applied Physics<ul><li>Applied Physics Lab</li></ul></li>
+<li>Pakistan Studies</li>
+<li>Fehme Quran</li>
+</ul>
+</div>
+<h2>HTML Terms</h2>
+<dl>
+<dt>HTML</dt><dd>A markup language used to structure web pages.</dd>
+<dt>Element</dt><dd>A part of an HTML page, usually made with tags and content.</dd>
+<dt>Attribute</dt><dd>Extra information added to an HTML element.</dd>
+</dl>
+<p><a href="index.html">Return to index.html</a></p>
 </body>
 </html>

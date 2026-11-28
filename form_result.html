@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Form Result</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Form Result</h1>
+<nav aria-label="Main navigation"><ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="tables.html">Timetable and Lists</a></li>
+<li><a class="active" aria-current="location" href="register.html">Registration Form</a></li>
+<li><a href="media.html">Graphics and Media</a></li>
+</ul></nav>
+<p id="message">Submitted form fields will appear below.</p>
+<div id="result"></div>
+<p>Note: Browsers do not include file contents from a file input when a form uses GET.</p>
+<script>
+const parameters = new URLSearchParams(window.location.search);
+const result = document.getElementById("result");
+const message = document.getElementById("message");
+const entries = Array.from(parameters.entries());
+
+if (entries.length === 0) {
+    message.textContent = "No form data received. Submit the registration form first.";
+} else {
+    message.textContent = "Form fields received:";
+    const table = document.createElement("table");
+    const heading = document.createElement("tr");
+    heading.innerHTML = "<th>Field</th><th>Value</th>";
+    table.appendChild(heading);
+
+    for (const [field, value] of entries) {
+        const row = document.createElement("tr");
+        const fieldCell = document.createElement("td");
+        const valueCell = document.createElement("td");
+        fieldCell.textContent = field;
+        valueCell.textContent = field === "password" ? "[hidden]" : value;
+        row.appendChild(fieldCell);
+        row.appendChild(valueCell);
+        table.appendChild(row);
+    }
+    result.appendChild(table);
+}
+</script>
+</body>
+</html>

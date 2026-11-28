@@ -1,24 +1,86 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
+<title>Student Registration Form</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Register</title>
 <link rel="stylesheet" href="style.css">
-
 </head>
 <body>
-<nav><ul>
+<h1>Student Registration Form</h1>
+<nav aria-label="Main navigation"><ul>
 <li><a href="index.html">Home</a></li>
-<li><a href="tables.html">Timetable</a></li>
-<li><a href="register.html" class="active" aria-current="page">Register</a></li>
-<li><a href="media.html">Media</a></li>
+<li><a href="tables.html">Timetable and Lists</a></li>
+<li><a class="active" aria-current="page" href="register.html">Registration Form</a></li>
+<li><a href="media.html">Graphics and Media</a></li>
 </ul></nav>
-<h1>Register</h1>
-<form>
-<label for="name">Student name</label><input id="name" name="name" required>
-<label for="registration">Registration number</label><input id="registration" name="registration" required>
-<button>Register</button>
+<form action="form_result.html" method="get">
+<fieldset>
+<legend>Personal Information</legend>
+<label for="name">Name:</label>
+<input type="text" id="name" name="name" required><br><br>
+
+<label for="password">Password (use a sample value for this lab):</label>
+<input type="password" id="password" placeholder="Sample password" minlength="6" required><br><br>
+
+<label for="email">Email:</label>
+<input type="email" id="email" name="email" required><br><br>
+
+<label for="phone">Telephone:</label>
+<input type="tel" id="phone" name="phone" placeholder="03XXXXXXXXX" required><br><br>
+
+<label for="dob">Date of Birth:</label>
+<input type="date" id="dob" name="dateOfBirth" required><br><br>
+
+<label for="colour">Favourite Colour:</label>
+<input type="color" id="colour" name="colour" value="#9b4d2e"><br><br>
+
+<label for="age">Age:</label>
+<input type="number" id="age" name="age" min="16" max="60" required><br><br>
+
+<label for="website">Website:</label>
+<input type="url" id="website" name="website" placeholder="https://example.com"><br><br>
+
+<label for="photo">Upload a File:</label>
+<input type="file" id="photo" name="photo" accept="image/*"><br><br>
+
+<label for="hours">Study Hours:</label>
+<input type="range" id="hours" name="studyHours" min="1" max="12" value="4"><br><br>
+
+<input type="checkbox" id="updates" name="updates" value="yes">
+<label for="updates">Receive academic updates</label><br><br>
+
+<p>Study Mode:</p>
+<input type="radio" id="onCampus" name="studyMode" value="On Campus" required>
+<label for="onCampus">On Campus</label>
+<input type="radio" id="online" name="studyMode" value="Online">
+<label for="online">Online</label>
+</fieldset>
+
+<fieldset>
+<legend>Academic Information</legend>
+<label for="semester">Semester:</label>
+<select id="semester" name="semester" required>
+<option value="Semester 1" selected>Semester 1</option>
+<option value="Semester 2">Semester 2</option>
+<option value="Semester 3">Semester 3</option>
+</select><br><br>
+
+<label for="course">Course / Department:</label>
+<input type="text" id="course" name="course" list="courses" placeholder="Choose or type a course">
+<datalist id="courses">
+<option value="BS Computer Science">
+<option value="Artificial Intelligence">
+<option value="Software Engineering">
+</datalist><br><br>
+
+<label for="subjects">Subjects:</label>
+<textarea id="subjects" name="subjects" rows="4" cols="40">AICT, AICT Lab, PF, PF Lab, Applied Physics, Applied Physics Lab, Pakistan Studies, Fehme Quran</textarea>
+</fieldset>
+
+<button type="submit">Submit</button>
+<button type="reset">Reset</button>
+<button type="submit" formtarget="_blank">Submit in New Tab</button>
 </form>
 </body>
 </html>

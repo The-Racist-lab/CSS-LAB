@@ -1,0 +1,16 @@
+body { margin: 2rem auto; max-width: 46rem; padding: 0 1rem; background: #f7f9f6; color: #233b38; font: 1rem/1.55 Arial, sans-serif; }
+h1, h2 { color: #174f48; font-family: Georgia, serif; }
+nav ul { display: flex; flex-wrap: wrap; list-style: none; gap: .25rem; padding: 0; }
+nav a { display: block; padding: .4rem .8rem; color: #174f48; }
+nav .active { background: #174f48; color: white; }
+nav a:hover { background: #d0e6dc; color: #123c36; }
+table { width: 100%; border-collapse: collapse; }
+caption { text-align: left; font-weight: bold; }
+th, td { padding: .5rem; text-align: left; border-bottom: 1px solid #aec6bb; }
+th { background: #245d52; color: white; }
+th:last-child, td:last-child { text-align: right; }
+tbody tr:nth-child(even) { background: #e2ede7; }
+tbody tr:hover { background: #c6dfd0; }
+input { display: block; margin-bottom: 1rem; padding: .5rem; }
+input:focus { outline: 3px solid teal; }
+figure { margin: 1rem 0; }
